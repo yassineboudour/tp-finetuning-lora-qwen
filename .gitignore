@@ -1,0 +1,8 @@
+checkpoints/
+modele_fusionne/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+finetune_classification.ipynb
+fine_tune_test.ipynb
+fine_tuning_v1.ipynb
